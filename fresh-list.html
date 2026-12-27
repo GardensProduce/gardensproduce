@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh List | Gardens Produce Inc.</title>
+  <meta name="description" content="The Gardens Produce Fresh List: fruits, vegetables, tropical produce and citrus delivered every morning to restaurants and small markets in Northern Virginia. Order on WhatsApp.">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo logo--img" title="Home"><img src="images/logo-header.png" alt="Gardens Produce Inc. – Fresh, Fast, Reliable" width="92" height="56"></a>
+
+      <!-- Clima de hoy en Woodbridge (se actualiza solo) -->
+      <div class="wx" id="wx" role="status" title="Rain, snow or shine, our trucks are on the road every night.">
+        <img class="wx-ico" id="wxIco" src="images/weather/partly-cloudy-day.svg" alt="">
+        <span class="wx__t" id="wxNow"><b class="wx__fb">Northern Virginia</b><small>Rain or shine</small></span>
+      </div>
+      <a class="app-btn" href="app.html" title="Get our app: order in a few taps" aria-label="Get the Gardens Produce app">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M12 7v6M9.5 10.5L12 13l2.5-2.5"/></svg><span>Get the App</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="produce.html">Produce</a>
+        <a href="fresh-list.html" class="is-current" aria-current="page">Fresh List</a>
+        <a href="index.html#serve">Who We Serve</a>
+        <a href="about.html">About</a>
+        <a href="index.html#why">Why Us</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="btn btn--dark" data-open-modal>Get a Quote</button>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== FRESH LIST: titulo ===================== -->
+    <section class="fl-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow--gold fade-up">Wholesale for restaurants &amp; small markets</p>
+        <h1 class="fl-hero__title fade-up" style="--d:.1s">Fresh <em>List</em></h1>
+        <p class="fl-hero__lead fade-up" style="--d:.2s">Everything on our trucks, delivered fresh every morning across Northern Virginia. Don't see what you need? Just ask. We never say "we don't have it."</p>
+        <div class="fl-tools fade-up" style="--d:.3s">
+          <label class="fl-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input type="search" id="flSearch" placeholder="Search produce..." aria-label="Search produce"></label>
+          <div class="fl-chips" id="flChips" role="tablist" aria-label="Categories">
+            <button class="fl-chip is-on" data-cat="All">All</button>
+            <button class="fl-chip" data-cat="Apples">Apples</button>
+            <button class="fl-chip" data-cat="Avocados">Avocados</button>
+            <button class="fl-chip" data-cat="Bananas">Bananas</button>
+            <button class="fl-chip" data-cat="Citrus">Citrus</button>
+            <button class="fl-chip" data-cat="Fruits">Fruits</button>
+            <button class="fl-chip" data-cat="Peppers">Peppers</button>
+            <button class="fl-chip" data-cat="Dry Peppers">Dry Peppers</button>
+            <button class="fl-chip" data-cat="Fresh Herbs">Fresh Herbs</button>
+            <button class="fl-chip" data-cat="Garlic">Garlic</button>
+            <button class="fl-chip" data-cat="Vegetables">Vegetables</button>
+            <button class="fl-chip" data-cat="Tomatoes">Tomatoes</button>
+            <button class="fl-chip" data-cat="Dry">Dry</button>
+          </div>
+        </div>
+        <p class="fl-count" id="flCount" role="status">84 products</p>
+      </div>
+    </section>
+
+    <!-- ===================== FRESH LIST: productos ===================== -->
+    <section class="container fl-grid" id="flGrid">
+        <article class="fl-card" data-cat="Apples" data-name="apple gala 88ct">
+          <div class="fl-card__img"><img src="images/list/p-apple-gala.jpg" alt="Apple Gala 88ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Apples</span>
+            <h3>Apple Gala 88ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Apple%20Gala%2088ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Apples" data-name="apple red 88ct">
+          <div class="fl-card__img"><img src="images/list/p-red-apple.jpg" alt="Apple Red 88ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Apples</span>
+            <h3>Apple Red 88ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Apple%20Red%2088ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Apples" data-name="apple red 72ct">
+          <div class="fl-card__img"><img src="images/list/p-red-apple.jpg" alt="Apple Red 72ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Apples</span>
+            <h3>Apple Red 72ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Apple%20Red%2072ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Avocados" data-name="avocado villita 32ct">
+          <div class="fl-card__img"><img src="images/list/p-avo-ripe-32.jpg" alt="Avocado Villita 32ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Avocados</span>
+            <h3>Avocado Villita 32ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Avocado%20Villita%2032ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Avocados" data-name="avocado villita 36ct">
+          <div class="fl-card__img"><img src="images/list/p-avo-ripe-36.jpg" alt="Avocado Villita 36ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Avocados</span>
+            <h3>Avocado Villita 36ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Avocado%20Villita%2036ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Avocados" data-name="avocado villita 48ct green / ripe">
+          <div class="fl-card__img"><img src="images/list/p-avo-ripe-48.jpg" alt="Avocado Villita 48ct Green / Ripe" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Avocados</span>
+            <h3>Avocado Villita 48ct Green / Ripe</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Avocado%20Villita%2048ct%20Green%20/%20Ripe.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Bananas" data-name="banana green no gas premium">
+          <div class="fl-card__img"><img src="images/list/p-banana-greeb.jpg" alt="Banana Green No Gas Premium" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Bananas</span>
+            <h3>Banana Green No Gas Premium</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Banana%20Green%20No%20Gas%20Premium.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Bananas" data-name="banana dole yellow turning">
+          <div class="fl-card__img"><img src="images/list/p-bananas.jpg" alt="Banana Dole Yellow Turning" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Bananas</span>
+            <h3>Banana Dole Yellow Turning</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Banana%20Dole%20Yellow%20Turning.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Bananas" data-name="banana baby">
+          <div class="fl-card__img"><img src="images/list/p-banana-baby.jpg" alt="Banana Baby" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Bananas</span>
+            <h3>Banana Baby</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Banana%20Baby.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="orange navel/valencia cal. 56ct">
+          <div class="fl-card__img"><img src="images/list/oranges.jpg" alt="Orange Navel/Valencia Cal. 56ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Orange Navel/Valencia Cal. 56ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Orange%20Navel/Valencia%20Cal.%2056ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="orange navel/valencia cal. 88ct">
+          <div class="fl-card__img"><img src="images/list/oranges.jpg" alt="Orange Navel/Valencia Cal. 88ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Orange Navel/Valencia Cal. 88ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Orange%20Navel/Valencia%20Cal.%2088ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="lime mx 175ct">
+          <div class="fl-card__img"><img src="images/list/p-limes-mx.jpg" alt="Lime Mx 175ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Lime Mx 175ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Lime%20Mx%20175ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="lime mx 200ct">
+          <div class="fl-card__img"><img src="images/list/p-limes-mx.jpg" alt="Lime Mx 200ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Lime Mx 200ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Lime%20Mx%20200ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="lime mx 230ct">
+          <div class="fl-card__img"><img src="images/list/p-limes-mx.jpg" alt="Lime Mx 230ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Lime Mx 230ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Lime%20Mx%20230ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Citrus" data-name="lemon yellow 140ct">
+          <div class="fl-card__img"><img src="images/list/p-limes.jpg" alt="Lemon Yellow 140ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Citrus</span>
+            <h3>Lemon Yellow 140ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Lemon%20Yellow%20140ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="mango 7/8ct">
+          <div class="fl-card__img"><img src="images/list/p-fruits.jpg" alt="Mango 7/8ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Mango 7/8ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Mango%207/8ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="mango ataulfo 14/16ct">
+          <div class="fl-card__img"><img src="images/list/p-mango-ataulfo.jpg" alt="Mango Ataulfo 14/16ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Mango Ataulfo 14/16ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Mango%20Ataulfo%2014/16ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="mango criollo baby mango">
+          <div class="fl-card__img"><img src="images/list/p-mango-criollo.jpg" alt="Mango Criollo Baby Mango" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Mango Criollo Baby Mango</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Mango%20Criollo%20Baby%20Mango.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="mamey/zapote 25#">
+          <div class="fl-card__img"><img src="images/list/mamey.jpg" alt="Mamey/Zapote 25#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Mamey/Zapote 25#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Mamey/Zapote%2025%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="nance garabato 30#">
+          <div class="fl-card__img"><img src="images/list/p-nance.jpg" alt="Nance Garabato 30#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Nance Garabato 30#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Nance%20Garabato%2030%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="pineapple 6/7ct">
+          <div class="fl-card__img"><img src="images/list/pineapple.jpg" alt="Pineapple 6/7ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Pineapple 6/7ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Pineapple%206/7ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="papaya yellow">
+          <div class="fl-card__img"><img src="images/list/papaya.jpg" alt="Papaya Yellow" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Papaya Yellow</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Papaya%20Yellow.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="plantain turbana turning yellow 50#">
+          <div class="fl-card__img"><img src="images/list/plantains.jpg" alt="Plantain Turbana Turning Yellow 50#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Plantain Turbana Turning Yellow 50#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Plantain%20Turbana%20Turning%20Yellow%2050%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="plantain green no gas 50#">
+          <div class="fl-card__img"><img src="images/list/p-plantain-green.jpg" alt="Plantain Green No Gas 50#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Plantain Green No Gas 50#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Plantain%20Green%20No%20Gas%2050%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="watermelon each">
+          <div class="fl-card__img"><img src="images/list/watermelon.jpg" alt="Watermelon Each" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Watermelon Each</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Watermelon%20Each.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="rambutan 15#">
+          <div class="fl-card__img"><img src="images/list/rambutan.jpg" alt="Rambutan 15#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Rambutan 15#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Rambutan%2015%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="cantaloupe 9/12ct">
+          <div class="fl-card__img"><img src="images/list/p-cantaloupe.jpg" alt="Cantaloupe 9/12ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Cantaloupe 9/12ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cantaloupe%209/12ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="melon honeydew jbo.">
+          <div class="fl-card__img"><img src="images/list/p-mel-honeydew.jpg" alt="Melon Honeydew Jbo." loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Melon Honeydew Jbo.</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Melon%20Honeydew%20Jbo..%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="peach">
+          <div class="fl-card__img"><img src="images/list/p-peach.jpg" alt="Peach" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Peach</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Peach.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="plum red">
+          <div class="fl-card__img"><img src="images/list/p-plum-red.jpg" alt="Plum Red" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Plum Red</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Plum%20Red.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="blackberry">
+          <div class="fl-card__img"><img src="images/list/p-blackberry.jpg" alt="Blackberry" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Blackberry</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Blackberry.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="raspberry">
+          <div class="fl-card__img"><img src="images/list/p-rasberry.jpg" alt="Raspberry" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Raspberry</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Raspberry.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="strawberry">
+          <div class="fl-card__img"><img src="images/list/p-strawberries.jpg" alt="Strawberry" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Strawberry</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Strawberry.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="cherry red">
+          <div class="fl-card__img"><img src="images/list/p-cherry-red.jpg" alt="Cherry Red" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Cherry Red</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cherry%20Red.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="grape white">
+          <div class="fl-card__img"><img src="images/list/p-grape-white.jpg" alt="Grape White" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Grape White</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Grape%20White.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="grape black">
+          <div class="fl-card__img"><img src="images/list/p-red-grape.jpg" alt="Grape Black" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Grape Black</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Grape%20Black.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="tai guava">
+          <div class="fl-card__img"><img src="images/list/p-tai-guava.jpg" alt="Tai Guava" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Tai Guava</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Tai%20Guava.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fruits" data-name="dry coconut white">
+          <div class="fl-card__img"><img src="images/list/p-coconut.jpg" alt="Dry Coconut White" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fruits</span>
+            <h3>Dry Coconut White</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Dry%20Coconut%20White.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="green peppers jbo. bushel">
+          <div class="fl-card__img"><img src="images/list/green-bell-peppers.jpg" alt="Green Peppers Jbo. Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Green Peppers Jbo. Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Green%20Peppers%20Jbo.%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="red peppers jbo. bushel">
+          <div class="fl-card__img"><img src="images/list/p-vegetables.jpg" alt="Red Peppers Jbo. Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Red Peppers Jbo. Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Red%20Peppers%20Jbo.%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="jalapeño green jbo. mx bushel">
+          <div class="fl-card__img"><img src="images/list/p-jalapeno.jpg" alt="Jalapeño Green Jbo. Mx Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Jalapeño Green Jbo. Mx Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Jalape%C3%B1o%20Green%20Jbo.%20Mx%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="poblano jbo. bushel">
+          <div class="fl-card__img"><img src="images/list/p-poblano-peppers.jpg" alt="Poblano Jbo. Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Poblano Jbo. Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Poblano%20Jbo.%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="serrano bushel">
+          <div class="fl-card__img"><img src="images/list/p-serrano.jpg" alt="Serrano Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Serrano Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Serrano%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Peppers" data-name="habanero red">
+          <div class="fl-card__img"><img src="images/list/p-habanero-red.jpg" alt="Habanero Red" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Peppers</span>
+            <h3>Habanero Red</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Habanero%20Red.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry Peppers" data-name="chile ancho 25#">
+          <div class="fl-card__img"><img src="images/list/p-chile-ancho.jpg" alt="Chile Ancho 25#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry Peppers</span>
+            <h3>Chile Ancho 25#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Chile%20Ancho%2025%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry Peppers" data-name="guajillo mx. 25#">
+          <div class="fl-card__img"><img src="images/list/p-chile-guajillo.jpg" alt="Guajillo Mx. 25#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry Peppers</span>
+            <h3>Guajillo Mx. 25#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Guajillo%20Mx.%2025%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry Peppers" data-name="morita">
+          <div class="fl-card__img"><img src="images/list/p-chile-morita.jpg" alt="Morita" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry Peppers</span>
+            <h3>Morita</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Morita.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fresh Herbs" data-name="cilantro bushel">
+          <div class="fl-card__img"><img src="images/list/cilantro.jpg" alt="Cilantro Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fresh Herbs</span>
+            <h3>Cilantro Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cilantro%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fresh Herbs" data-name="mint / hierbabuena">
+          <div class="fl-card__img"><img src="images/list/p-mint.jpg" alt="Mint / Hierbabuena" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fresh Herbs</span>
+            <h3>Mint / Hierbabuena</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Mint%20/%20Hierbabuena.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fresh Herbs" data-name="thyme">
+          <div class="fl-card__img"><img src="images/list/p-thyme.jpg" alt="Thyme" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fresh Herbs</span>
+            <h3>Thyme</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Thyme.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Fresh Herbs" data-name="oregano">
+          <div class="fl-card__img"><img src="images/list/p-oregano.jpg" alt="Oregano" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Fresh Herbs</span>
+            <h3>Oregano</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Oregano.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Garlic" data-name="garlic peeled jar 5#">
+          <div class="fl-card__img"><img src="images/list/p-garlic-peeled.jpg" alt="Garlic Peeled Jar 5#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Garlic</span>
+            <h3>Garlic Peeled Jar 5#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Garlic%20Peeled%20Jar%205%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Garlic" data-name="garlic sleeve white chinese">
+          <div class="fl-card__img"><img src="images/list/garlic.jpg" alt="Garlic Sleeve White Chinese" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Garlic</span>
+            <h3>Garlic Sleeve White Chinese</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Garlic%20Sleeve%20White%20Chinese.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Garlic" data-name="ginger chinese">
+          <div class="fl-card__img"><img src="images/list/ginger.jpg" alt="Ginger Chinese" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Garlic</span>
+            <h3>Ginger Chinese</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Ginger%20Chinese.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="box green cabbages">
+          <div class="fl-card__img"><img src="images/list/cabbage.jpg" alt="Box Green Cabbages" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Box Green Cabbages</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Box%20Green%20Cabbages.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="bag green cabbages">
+          <div class="fl-card__img"><img src="images/list/p-cabbage-bag.jpg" alt="Bag Green Cabbages" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Bag Green Cabbages</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Bag%20Green%20Cabbages.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="carrot loose 50#">
+          <div class="fl-card__img"><img src="images/list/carrots.jpg" alt="Carrot Loose 50#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Carrot Loose 50#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Carrot%20Loose%2050%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="cauliflower 12ct">
+          <div class="fl-card__img"><img src="images/list/p-cauliflower.jpg" alt="Cauliflower 12ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Cauliflower 12ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cauliflower%2012ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="celery sleeve">
+          <div class="fl-card__img"><img src="images/list/p-celery.jpg" alt="Celery Sleeve" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Celery Sleeve</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Celery%20Sleeve.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="corn white">
+          <div class="fl-card__img"><img src="images/list/p-white-corn.jpg" alt="Corn White" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Corn White</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Corn%20White.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="corn yellow">
+          <div class="fl-card__img"><img src="images/list/p-corn-yellow.jpg" alt="Corn Yellow" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Corn Yellow</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Corn%20Yellow.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="corn bicolor elote">
+          <div class="fl-card__img"><img src="images/list/p-bicolor-corn.jpg" alt="Corn Bicolor" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Corn Bicolor</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Corn%20Bicolor.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="cucumber bushel jbo. mx">
+          <div class="fl-card__img"><img src="images/list/p-cucumber.jpg" alt="Cucumber Bushel Jbo. Mx" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Cucumber Bushel Jbo. Mx</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cucumber%20Bushel%20Jbo.%20Mx.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="lettuce cello cal.">
+          <div class="fl-card__img"><img src="images/list/iceberg-lettuce.jpg" alt="Lettuce Cello Cal." loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Lettuce Cello Cal.</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Lettuce%20Cello%20Cal..%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="onion colossal 50#">
+          <div class="fl-card__img"><img src="images/list/yellow-onions.jpg" alt="Onion Colossal 50#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Onion Colossal 50#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Onion%20Colossal%2050%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="white onion mx. 50#">
+          <div class="fl-card__img"><img src="images/list/white-onions.jpg" alt="White Onion Mx. 50#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>White Onion Mx. 50#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20White%20Onion%20Mx.%2050%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="red onion jbo.">
+          <div class="fl-card__img"><img src="images/list/p-red-onions.jpg" alt="Red Onion Jbo." loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Red Onion Jbo.</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Red%20Onion%20Jbo..%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="green onion">
+          <div class="fl-card__img"><img src="images/list/p-green-onions.jpg" alt="Green Onion" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Green Onion</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Green%20Onion.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="broccoli crown">
+          <div class="fl-card__img"><img src="images/list/broccoli.jpg" alt="Broccoli Crown" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Broccoli Crown</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Broccoli%20Crown.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="green bean">
+          <div class="fl-card__img"><img src="images/list/p-green-bean.jpg" alt="Green Bean" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Green Bean</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Green%20Bean.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="potato idaho 80/90/100ct">
+          <div class="fl-card__img"><img src="images/list/potatoes.jpg" alt="Potato Idaho 80/90/100ct" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Potato Idaho 80/90/100ct</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Potato%20Idaho%2080/90/100ct.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="radish bunch mx.">
+          <div class="fl-card__img"><img src="images/list/p-radish.jpg" alt="Radish Bunch Mx." loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Radish Bunch Mx.</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Radish%20Bunch%20Mx..%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="chayote turbana">
+          <div class="fl-card__img"><img src="images/list/p-chayote-squash.jpg" alt="Chayote Turbana" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Chayote Turbana</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Chayote%20Turbana.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="pipián 35#">
+          <div class="fl-card__img"><img src="images/list/p-pipian.jpg" alt="Pipián 35#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Pipián 35#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Pipi%C3%A1n%2035%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Vegetables" data-name="cactus (nopal) nopales">
+          <div class="fl-card__img"><img src="images/list/cactus.jpg" alt="Cactus (Nopal)" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Vegetables</span>
+            <h3>Cactus (Nopal)</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cactus%20%28Nopal%29.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Tomatoes" data-name="roma jumbo">
+          <div class="fl-card__img"><img src="images/list/roma-tomatoes.jpg" alt="Roma Jumbo" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Tomatoes</span>
+            <h3>Roma Jumbo</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Roma%20Jumbo.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Tomatoes" data-name="tomato 5x6 / 6x6">
+          <div class="fl-card__img"><img src="images/list/p-5x5-tomatoe.jpg" alt="Tomato 5x6 / 6x6" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Tomatoes</span>
+            <h3>Tomato 5x6 / 6x6</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Tomato%205x6%20/%206x6.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Tomatoes" data-name="tomatillo green bushel">
+          <div class="fl-card__img"><img src="images/list/tomatillos.jpg" alt="Tomatillo Green Bushel" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Tomatoes</span>
+            <h3>Tomatillo Green Bushel</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Tomatillo%20Green%20Bushel.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Tomatoes" data-name="grape tomato">
+          <div class="fl-card__img"><img src="images/list/p-grape-tomatoe.jpg" alt="Grape Tomato" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Tomatoes</span>
+            <h3>Grape Tomato</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Grape%20Tomato.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Tomatoes" data-name="yuca turbana">
+          <div class="fl-card__img"><img src="images/list/yuca.jpg" alt="Yuca Turbana" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Tomatoes</span>
+            <h3>Yuca Turbana</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Yuca%20Turbana.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry" data-name="corn husk hoja para tamal">
+          <div class="fl-card__img"><img src="images/list/p-corn-husk.jpg" alt="Corn Husk Hoja para Tamal" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry</span>
+            <h3>Corn Husk Hoja para Tamal</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Corn%20Husk%20Hoja%20para%20Tamal.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry" data-name="jamaica flower">
+          <div class="fl-card__img"><img src="images/list/p-jamaica-flower.jpg" alt="Jamaica Flower" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry</span>
+            <h3>Jamaica Flower</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Jamaica%20Flower.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry" data-name="tamarindo 25#">
+          <div class="fl-card__img"><img src="images/list/p-tamarindo.jpg" alt="Tamarindo 25#" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry</span>
+            <h3>Tamarindo 25#</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Tamarindo%2025%23.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+        <article class="fl-card" data-cat="Dry" data-name="maíz pozolero rojo">
+          <div class="fl-card__img"><img src="images/list/p-maiz-pozolero.jpg" alt="Maíz Pozolero Rojo" loading="lazy"></div>
+          <div class="fl-card__body">
+            <span class="fl-card__cat">Dry</span>
+            <h3>Maíz Pozolero Rojo</h3>
+            <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Ma%C3%ADz%20Pozolero%20Rojo.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
+          </div>
+        </article>
+    </section>
+    <p class="container fl-empty" id="flEmpty" hidden>No match on the list, but we can still bring it. <a href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20do%20you%20have%3A%20" target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
+
+    <!-- ===================== LLAMADO A LA ACCION ===================== -->
+    <section class="section center-cta reveal">
+      <h2 class="title">Need something <em>not listed</em>?</h2>
+      <p>This is just part of what we carry. Tell us what your kitchen needs and we'll bring it.</p>
+      <div class="split__btns">
+        <a class="btn order-btn order-btn--wa" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27m%20looking%20for%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Ask on WhatsApp</a>
+        <a href="tel:5716459610" class="btn btn--line">Call (571) 645-9610</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA OSCURO ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h4>Produce</h4>
+        <a href="produce.html">Fresh Fruits</a><a href="produce.html">Fresh Vegetables</a><a href="produce.html">Avocado</a><a href="produce.html">Citrus</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">Our Story</a><a href="index.html#serve">Who We Serve</a><a href="index.html#why">Why Us</a><a href="index.html#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <span>3095 Acorn Ct., Woodbridge, VA 22193</span>
+        <a href="tel:5716459610">(571) 645-9610</a>
+        <a href="mailto:gardensproduce@gmail.com">gardensproduce@gmail.com</a>
+      </div>
+      <div>
+        <h4>Stay in Touch</h4>
+        <div class="social">
+          <a href="https://instagram.com/gardensproduce" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".6"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100064562700060" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+          </a>
+          <a href="https://x.com/Gardens_Produce" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20"/></svg>
+          </a>
+        </div>
+        <button class="btn btn--light" data-open-modal>Get a Quote</button>
+      </div>
+    </div>
+    <div class="container footer__bottom">© <span id="year"></span> Gardens Produce Inc. · Eat well · Live well · Be well</div>
+  </footer>
+
+  <!-- ===================== VENTANA DE COTIZACIÓN ===================== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__img"><img src="images/modal.jpg" alt="Gardens Produce refrigerated delivery truck"></div>
+      <div class="modal__body">
+        <button class="modal__close" data-close-modal aria-label="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <p class="eyebrow">Let's work together</p>
+        <h2 id="modalTitle">Get Fresh Produce Delivered to Your Business</h2>
+        <form class="line-form line-form--dark" id="modalForm">
+          <input type="text" id="modalName" placeholder="Full Name" aria-label="Full name" required>
+          <input type="email" id="modalEmail" placeholder="Email Address" aria-label="Email address" required>
+          <button type="submit" class="btn btn--dark">Request a Quote</button>
+        </form>
+        <p class="modal__sep">or</p>
+        <a class="btn order-btn order-btn--wa modal__wa" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20place%20an%20order%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order on WhatsApp</a>
+        <p class="modal__or">Or call <a href="tel:5716459610">(571) 645-9610</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Boton flotante de WhatsApp para hacer pedidos -->
+  <a class="wa-float" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20place%20an%20order%3A%20" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg><span>Order on WhatsApp</span></a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

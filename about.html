@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Gardens Produce Inc.</title>
+  <meta name="description" content="Gardens Produce is a family-owned produce distributor in Woodbridge, VA, established in December 2020.">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo logo--img" title="Home"><img src="images/logo-header.png" alt="Gardens Produce Inc. – Fresh, Fast, Reliable" width="92" height="56"></a>
+
+      <!-- Clima de hoy en Woodbridge (se actualiza solo) -->
+      <div class="wx" id="wx" role="status" title="Rain, snow or shine, our trucks are on the road every night.">
+        <img class="wx-ico" id="wxIco" src="images/weather/partly-cloudy-day.svg" alt="">
+        <span class="wx__t" id="wxNow"><b class="wx__fb">Northern Virginia</b><small>Rain or shine</small></span>
+      </div>
+      <a class="app-btn" href="app.html" title="Get our app: order in a few taps" aria-label="Get the Gardens Produce app">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M12 7v6M9.5 10.5L12 13l2.5-2.5"/></svg><span>Get the App</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="produce.html">Produce</a>
+        <a href="fresh-list.html">Fresh List</a>
+        <a href="index.html#serve">Who We Serve</a>
+        <a href="about.html" class="is-current" aria-current="page">About</a>
+        <a href="index.html#why">Why Us</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="btn btn--dark" data-open-modal>Get a Quote</button>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== BANNER (foto ancha con título) ===================== -->
+    <!-- Banner: images/banner-about.png (ancho y horizontal, 2400 x 600) -->
+    <section class="banner banner--light">
+      <img class="banner__img" src="images/banner-about.png" alt="">
+      <h1 class="banner__title">About Us</h1>
+    </section>
+
+    <!-- ===================== INTRODUCCIÓN ===================== -->
+    <section class="intro reveal">
+      <p>Gardens Produce is a family-owned produce distributor, established in December 2020 in Woodbridge, Virginia. We supply restaurants and small markets with fresh fruits and vegetables.</p>
+    </section>
+
+    <!-- ===================== NUESTRA HISTORIA (foto + texto) ===================== -->
+    <section class="container">
+      <div class="split reveal">
+        <div class="split__img"><img src="images/about-family.jpg" alt="The Gardens Produce family" loading="lazy"></div>
+        <div class="split__text">
+          <p class="eyebrow eyebrow--gold">Our story</p>
+          <h2 class="split__h">A Family <em>Business</em></h2>
+          <p class="big">One goal has guided us since day one: bringing local businesses the highest-quality fruits and vegetables.</p>
+          <p class="muted">Since December 2020, our family has run this business on a unique philosophy: we treat your restaurant or store as if it were our own. Our deliveries start at midnight, so your order is ready before you open your doors. "Out of stock" is not in our vocabulary. You will never hear "we don't have it" from us, because when a kitchen depends on us, failure is not an option. Every new partner receives the same promise: fresh produce, on time, every morning. We would love to add you to our route.</p>
+          <p class="muted" style="margin-top:14px">Remember the name: <strong>Gardens Produce &mdash; Fresh, Fast &amp; Reliable.</strong></p>
+        </div>
+      </div>
+          </section>
+
+    <!-- ===================== FRANJA CON IMAGEN FIJA (efecto ventana) ===================== -->
+    <section class="window-band">
+      <img class="window-band__img" src="images/about-band.jpg" alt="">
+      <div class="window-band__shade"></div>
+      <div class="container window-band__text">
+        <h2>Always Fresh,<br>Always Reliable</h2>
+        <p>Fresh fruits and vegetables for restaurants and small markets, delivered when you need them.</p>
+        <button class="btn btn--cream" data-open-modal>Get a Quote</button>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="split split--flip reveal">
+        <div class="split__img"><img src="images/about-mission.jpg" alt="Fresh produce ready for delivery" loading="lazy"></div>
+        <div class="split__text">
+          <p class="eyebrow eyebrow--gold">Our mission</p>
+          <h2 class="split__h">Quality That <em>Lasts</em></h2>
+          <p class="big">Our goal is quality produce that lasts longer.</p>
+          <ul class="dots">
+            <li>Saves our customers time</li>
+            <li>Saves our customers money</li>
+            <li>Keeps good food from going to waste</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VALORES ===================== -->
+    <section class="section">
+      <div class="container values reveal">
+        <h2 class="title">Eat well.<br>Live well.<br><em>Be well.</em></h2>
+        <ul class="rules rules--wide">
+          <li><strong>Freshness</strong><span>Produce picked and packed to arrive at its best.</span></li>
+          <li><strong>Friendly service</strong><span>A family business that knows its customers by name.</span></li>
+          <li><strong>Quick delivery</strong><span>Orders that reach your door when you need them.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== LLAMADO A LA ACCIÓN ===================== -->
+    <section class="band band--win">
+      <div class="band__text reveal">
+        <p class="eyebrow eyebrow--light">Work with us</p>
+        <h2>Let's Bring Fresh Produce to Your Business</h2>
+        <div class="split__btns">
+          <button class="btn btn--light" data-open-modal>Get a Quote</button>
+          <a href="index.html#contact" class="btn btn--outline-light">Contact Us</a>
+        </div>
+      </div>
+      <div class="band__say reveal">
+        <p class="band__say-big">Fresh every morning, <em>rain or shine.</em></p>
+        <p class="band__say-small">On the road at midnight, in your kitchen by 10 AM. Whatever your menu needs, we bring it.</p>
+      </div>
+      <div class="band__photo band__photo--win"><img src="images/about-veggies.jpg" alt="Fresh vegetables from Gardens Produce"></div>
+    </section>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA OSCURO ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h4>Produce</h4>
+        <a href="produce.html">Fresh Fruits</a><a href="produce.html">Fresh Vegetables</a><a href="produce.html">Avocado</a><a href="produce.html">Citrus</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">Our Story</a><a href="index.html#serve">Who We Serve</a><a href="index.html#why">Why Us</a><a href="index.html#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <span>3095 Acorn Ct., Woodbridge, VA 22193</span>
+        <a href="tel:5716459610">(571) 645-9610</a>
+        <a href="mailto:gardensproduce@gmail.com">gardensproduce@gmail.com</a>
+      </div>
+      <div>
+        <h4>Stay in Touch</h4>
+        <div class="social">
+          <a href="https://instagram.com/gardensproduce" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".6"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100064562700060" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+          </a>
+          <a href="https://x.com/Gardens_Produce" target="_blank" rel="noopener" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20"/></svg>
+          </a>
+        </div>
+        <button class="btn btn--light" data-open-modal>Get a Quote</button>
+      </div>
+    </div>
+    <div class="container footer__bottom">© <span id="year"></span> Gardens Produce Inc. · Eat well · Live well · Be well</div>
+  </footer>
+
+  <!-- ===================== VENTANA DE COTIZACIÓN ===================== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__img"><img src="images/modal.jpg" alt="Gardens Produce refrigerated delivery truck"></div>
+      <div class="modal__body">
+        <button class="modal__close" data-close-modal aria-label="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <p class="eyebrow">Let's work together</p>
+        <h2 id="modalTitle">Get Fresh Produce Delivered to Your Business</h2>
+        <form class="line-form line-form--dark" id="modalForm">
+          <input type="text" id="modalName" placeholder="Full Name" aria-label="Full name" required>
+          <input type="email" id="modalEmail" placeholder="Email Address" aria-label="Email address" required>
+          <button type="submit" class="btn btn--dark">Request a Quote</button>
+        </form>
+        <p class="modal__sep">or</p>
+        <a class="btn order-btn order-btn--wa modal__wa" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20place%20an%20order%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order on WhatsApp</a>
+        <p class="modal__or">Or call <a href="tel:5716459610">(571) 645-9610</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Boton flotante de WhatsApp para hacer pedidos -->
+  <a class="wa-float" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20place%20an%20order%3A%20" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg><span>Order on WhatsApp</span></a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
