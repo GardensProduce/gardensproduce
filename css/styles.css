@@ -1163,3 +1163,12 @@ body { overflow-x: clip; }
 .band .form__note.is-ok { color: #fff; }
 .form__note.is-err { color: #a3361f; }
 .form__note a { color: inherit; text-decoration: underline; }
+
+/* Fresh List: la lupa ahora es un boton que busca */
+.fl-search { display: block; margin: 0; }
+.fl-search input { padding: 0 52px 0 18px; -webkit-appearance: none; appearance: none; }
+.fl-search input::-webkit-search-cancel-button { display: none; }
+.fl-search__go { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border: 0; border-radius: 50%; background: #5f7f55; display: grid; place-items: center; cursor: pointer; transition: background .25s; }
+.fl-search__go svg { position: static; transform: none; width: 18px; height: 18px; stroke: #fff; }
+.fl-search__go:hover { background: #33482b; }
+.center-cta { padding-left: 24px; padding-right: 24px; }

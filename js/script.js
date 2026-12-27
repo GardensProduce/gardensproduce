@@ -390,5 +390,18 @@ document.addEventListener('fullscreenchange', () => {
   chips.forEach(b => b.addEventListener('click', () => {
     chips.forEach(x => x.classList.toggle('is-on', x === b)); cat = b.dataset.cat; apply();
   }));
-  search.addEventListener('input', apply);
+  search.addEventListener('input', () => {
+    if (search.value.trim() && cat !== 'All') { cat = 'All'; chips.forEach(x => x.classList.toggle('is-on', x.dataset.cat === 'All')); }
+    apply();
+  });
+  // La lupa o la tecla "Buscar" del celular: busca, cierra el teclado y baja a los resultados
+  const sform = document.getElementById('flSearchForm');
+  if (sform) sform.addEventListener('submit', e => {
+    e.preventDefault();
+    if (search.value.trim()) { cat = 'All'; chips.forEach(x => x.classList.toggle('is-on', x.dataset.cat === 'All')); }
+    apply(); search.blur();
+    const target = document.getElementById('flCount') || document.getElementById('flGrid');
+    const y = target.getBoundingClientRect().top + window.scrollY - 100;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  });
 })();

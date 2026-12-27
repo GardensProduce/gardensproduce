@@ -55,8 +55,10 @@
         <h1 class="fl-hero__title fade-up" style="--d:.1s">Fresh <em>List</em></h1>
         <p class="fl-hero__lead fade-up" style="--d:.2s">Everything on our trucks, delivered fresh every morning across Northern Virginia. Don't see what you need? Just ask. We never say "we don't have it."</p>
         <div class="fl-tools fade-up" style="--d:.3s">
-          <label class="fl-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-            <input type="search" id="flSearch" placeholder="Search produce..." aria-label="Search produce"></label>
+          <form class="fl-search" id="flSearchForm" role="search">
+            <input type="search" id="flSearch" placeholder="Search produce..." aria-label="Search produce" enterkeyhint="search" autocomplete="off">
+            <button type="submit" class="fl-search__go" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+          </form>
           <div class="fl-chips" id="flChips" role="tablist" aria-label="Categories">
             <button class="fl-chip is-on" data-cat="All">All</button>
             <button class="fl-chip" data-cat="Apples">Apples</button>
@@ -679,7 +681,7 @@
             <a class="fl-card__order" href="https://wa.me/15716459610?text=Hi%20Gardens%20Produce%2C%20I%27d%20like%20to%20order%3A%20Cactus%20%28Nopal%29.%20Quantity%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path class="f" d="M9.1 7.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.7-1.8z"/></svg>Order</a>
           </div>
         </article>
-        <article class="fl-card" data-cat="Tomatoes" data-name="roma jumbo">
+        <article class="fl-card" data-cat="Tomatoes" data-name="roma jumbo tomato tomatoes">
           <div class="fl-card__img"><img src="images/list/roma-tomatoes.jpg" alt="Roma Jumbo" loading="lazy"></div>
           <div class="fl-card__body">
             <span class="fl-card__cat">Tomatoes</span>
