@@ -1030,8 +1030,7 @@ body { overflow-x: clip; }
 .fl-hero__lead { max-width: 620px; margin: 0 0 34px; font-size: 18px; line-height: 1.6; color: var(--muted); }
 .fl-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
 .fl-search { position: relative; flex: 0 1 340px; }
-.fl-search svg { position: absolute; left: 14px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; }
-.fl-search input { width: 100%; height: 46px; padding: 0 16px 0 42px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; font: 15px var(--sans); color: var(--ink); outline: none; }
+.fl-search input { width: 100%; height: 46px; padding: 0 52px 0 18px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; font: 15px var(--sans); color: var(--ink); outline: none; }
 .fl-search input:focus { border-color: #5f7f55; box-shadow: 0 0 0 3px rgba(95, 127, 85, .18); }
 .fl-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .fl-chip { height: 40px; padding: 0 18px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; font: 600 14px var(--sans); color: var(--ink); cursor: pointer; transition: background .25s, color .25s, border-color .25s; }
@@ -1168,7 +1167,7 @@ body { overflow-x: clip; }
 .fl-search { display: block; margin: 0; }
 .fl-search input { padding: 0 52px 0 18px; -webkit-appearance: none; appearance: none; }
 .fl-search input::-webkit-search-cancel-button { display: none; }
-.fl-search__go { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border: 0; border-radius: 50%; background: #5f7f55; display: grid; place-items: center; cursor: pointer; transition: background .25s; }
-.fl-search__go svg { position: static; transform: none; width: 18px; height: 18px; stroke: #fff; }
+.fl-search__go { position: absolute; right: 4px; top: 3px; left: auto; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: #5f7f55; -webkit-appearance: none; appearance: none; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .25s; }
+.fl-search__go svg { display: block; width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
 .fl-search__go:hover { background: #33482b; }
 .center-cta { padding-left: 24px; padding-right: 24px; }
